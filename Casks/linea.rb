@@ -1,6 +1,6 @@
 cask "linea" do
-  version "0.9.3"
-  sha256 "98c39cd1648f2a32ead64b7a1a344dc166e34ded6476233c3d145339c6ec4a89"
+  version "0.9.4"
+  sha256 "e83ddbe4910a39ba4fd743326f87b7ab9de6374d98a9e867e4e1266061b1ec05"
 
   url "https://download.uselinea.com/mac/versions/#{version}/Linea.dmg"
   name "Linea"
